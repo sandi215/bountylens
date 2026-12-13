@@ -1,0 +1,10 @@
+{
+  "name": "bountylens",
+  "version": "1.0.0",
+  "description": "MCP server + web playground that gives AI agents bug-bounty triage: program gates, scope check, duplicate screen, GAS/SKIP verdict.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "bountylens": "src/server.mjs" },
+  "scripts": { "start": "node src/server.mjs", "test": "node --test" },
+  "engines": { "node": ">=18" }
+}
